@@ -1,0 +1,16 @@
+[package]
+name = "ray_vox_diorama"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+minifb = "0.25"
+nalgebra-glm = "0.18"
+
+[profile.release]
+opt-level = 2
+debug = true
+panic = "unwind"
+lto = "thin"
+overflow-checks = true
+codegen-units = 1
